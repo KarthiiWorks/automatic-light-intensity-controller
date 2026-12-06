@@ -98,9 +98,8 @@ Refer to the wiring diagram available in the `Circuit` folder.
 
 ## 9. Simulation
 
-The circuit can be tested using the Wokwi Arduino simulator.
+The circuit can be tested using the TINKERCAD  Arduino simulator.
 
-Simulation Link: [Add Wokwi Project URL]
 
 ## 10. Conclusion
 
