@@ -108,9 +108,4 @@ This project demonstrates the fundamentals of Arduino-based embedded systems, in
 
 It provides a simple practical implementation of a sensor-driven electronic control system.
 
-## 11. Future Improvements
 
-- Implement sensor reading filtering.
-- Introduce configurable light intensity thresholds.
-- Add multiple LED outputs.
-- Extend the circuit to support automatic lighting applications.
