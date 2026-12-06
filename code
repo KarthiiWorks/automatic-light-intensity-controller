@@ -1,0 +1,55 @@
+
+/*
+  Project: Automatic Light Intensity Controller
+  Board: Arduino Uno
+  Sensor: LDR
+  Output: LED (PWM)
+*/
+
+const int LDR_PIN = A0;
+const int LED_PIN = 9;
+
+const unsigned long SAMPLE_INTERVAL = 500;
+
+unsigned long previousMillis = 0;
+
+int sensorValue = 0;
+int ledBrightness = 0;
+
+void setup() {
+  pinMode(LED_PIN, OUTPUT);
+
+  Serial.begin(9600);
+
+  Serial.println("Automatic Light Intensity Controller");
+  Serial.println("------------------------------------");
+}
+
+void loop() {
+
+  unsigned long currentMillis = millis();
+
+  // Read sensor every 500 milliseconds
+  if (currentMillis - previousMillis >= SAMPLE_INTERVAL) {
+
+    previousMillis = currentMillis;
+
+    // Read analog value from LDR
+    sensorValue = analogRead(LDR_PIN);
+
+    // Convert sensor reading into LED brightness
+    ledBrightness = map(sensorValue, 0, 1023, 0, 255);
+
+    ledBrightness = constrain(ledBrightness, 0, 255);
+
+    // Control LED using PWM
+    analogWrite(LED_PIN, ledBrightness);
+
+    // Display sensor and output values
+    Serial.print("Light Sensor: ");
+    Serial.print(sensorValue);
+
+    Serial.print(" | LED Brightness: ");
+    Serial.println(ledBrightness);
+  }
+}
