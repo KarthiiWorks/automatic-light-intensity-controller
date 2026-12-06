@@ -94,7 +94,7 @@ The Serial Monitor displays:
 
 The Arduino Uno circuit consists of an LDR voltage divider connected to analog pin A0 and an LED connected to PWM pin D9.
 
-Refer to the wiring diagram available in the ` Circuit diagram ` folder.
+Refer to the wiring diagram available in the ` circuit diagram for automatic-light-intensity-controller` folder.
 
 ## 9. Simulation
 
